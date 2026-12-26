@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kwhlabel.deepfundai.com/sitemap.xml

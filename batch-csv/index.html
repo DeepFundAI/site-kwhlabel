@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none';">
+  <title>Batch CSV EnergyGuide &amp; Lighting Facts Labels — 100 SKUs Free Offline CMYK PDF</title>
+  <meta name="description" content="Audit and print up to 100 mixed US FTC 16 CFR Part 305 SKUs offline onto US Letter DeviceCMYK proof sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kwhlabel.deepfundai.com/batch-csv/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Batch CSV EnergyGuide &amp; Lighting Facts Labels — 100 SKUs Free Offline CMYK PDF">
+  <meta property="og:description" content="Audit and print up to 100 mixed US FTC 16 CFR Part 305 SKUs offline onto US Letter DeviceCMYK proof sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta property="og:url" content="https://kwhlabel.deepfundai.com/batch-csv/">
+  <meta property="og:image" content="https://kwhlabel.deepfundai.com/assets/og-kwhlabel.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Batch CSV EnergyGuide &amp; Lighting Facts Labels — 100 SKUs Free Offline CMYK PDF">
+  <meta name="twitter:description" content="Audit and print up to 100 mixed US FTC 16 CFR Part 305 SKUs offline onto US Letter DeviceCMYK proof sheets with 6.00 in / 150.0 mm calibration rulers.">
+  <meta name="twitter:image" content="https://kwhlabel.deepfundai.com/assets/og-kwhlabel.png">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/kwhlabel.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-wrap">
+        <span class="brand-mark">kWh</span>
+        <div>
+          <span class="brand-title">KwhLabel Local</span>
+          <span class="brand-sub">US FTC 16 CFR Part 305 Offline CMYK Prepress</span>
+        </div>
+      </div>
+      <nav class="nav-pills" aria-label="Primary"><a class="nav-pill" href="/">EnergyGuide & Lighting Workbench</a><a class="nav-pill active" href="/batch-csv/">Batch CSV (100 SKUs)</a><a class="nav-pill" href="/cfr-305-guide/">16 CFR Part 305 Guide</a></nav>
+    </div>
+  </header>
+  <main class="page-wrap">
+    <div class="disclosure-strip">Free Offline Prepress Preview (salesEnabled: false) · Generates US FTC 16 CFR Part 305 EnergyGuide & Lighting Facts artwork locally in your browser — does NOT perform DOE laboratory testing or submit CCMS filings.</div>
+    
+<section class="hero-banner">
+  <div>
+    <h1>Batch CSV to Native DeviceCMYK Proof Sheets (Up to 100 Mixed SKUs)</h1>
+    <p>Validate Appliance EnergyGuide (§305.20), Ceiling Fan (§305.21), and Lighting Facts (§305.23) SKUs offline. Exports 100%-scale US Letter CMYK PDFs with crop marks and 6.00 in / 150.0 mm rulers.</p>
+  </div>
+  <div class="badge-row"><span class="badge ok">100 SKUs Free</span><span class="badge neutral">Anti-Washout Validation</span></div>
+</section>
+
+<div class="card">
+  <div class="card-title"><span>1. Optional Shared Manufacturer &amp; DOE Rate Override</span></div>
+  <div class="form-grid">
+    <label class="field">Shared Brand / Manufacturer
+      <input id="b-brand" type="text" value="NorthGrid Appliances LLC">
+    </label>
+    <label class="field">Shared Electricity Rate ($/kWh)
+      <input id="b-rate" type="number" step="0.01" value="0.16">
+    </label>
+    <label class="check-label"><input id="b-override-brand" type="checkbox"> <span>Override CSV brand column with shared brand</span></label>
+    <label class="check-label"><input id="b-override-rate" type="checkbox"> <span>Override CSV ratePerKwh column with shared rate</span></label>
+  </div>
+  <div class="muted-txt mt-8">Hot-editing shared overrides re-evaluates math in real time while strictly preserving per-row CSV parse errors, labelType, and templateId.</div>
+</div>
+
+<div class="card">
+  <div class="card-title">
+    <span>2. Paste or Upload Mixed SKU CSV (Max 100 Rows · SKU &lt;= 28 WinAnsi Chars)</span>
+    <div class="chip-group">
+      <button type="button" id="btn-sample-csv" class="btn btn-sm">Load 6-SKU Sample</button>
+      <button type="button" id="btn-download-sample" class="btn btn-sm">Download Sample CSV</button>
+      <label class="btn btn-sm file-btn">Upload CSV<input id="input-csv-file" type="file" accept=".csv,text/csv"></label>
+    </div>
+  </div>
+  <textarea id="csv-input" class="csv-box" aria-label="Batch SKU CSV input"></textarea>
+  <div class="chip-group mt-10">
+    <button type="button" id="btn-parse-csv" class="btn btn-dark">Validate &amp; Build Queue</button>
+    <button type="button" id="btn-batch-pdf" class="btn btn-primary" disabled>Export Native CMYK Batch PDF</button>
+  </div>
+  <div id="batch-status" class="status-line mt-8 hidden"></div>
+</div>
+
+<div class="grid-main">
+  <div class="card">
+    <div class="card-title"><span>3. SKU Compliance Queue</span><span id="batch-summary"></span></div>
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead><tr><th>#</th><th>SKU</th><th>Type</th><th>Die</th><th>Status</th><th>Audit Detail</th><th>View</th></tr></thead>
+        <tbody id="batch-tbody"></tbody>
+      </table>
+    </div>
+  </div>
+  <div class="card sticky-col">
+    <div class="card-title"><span>Selected SKU Prepress Preview</span></div>
+    <div id="batch-preview-stage" class="svg-stage"></div>
+  </div>
+</div>
+
+  </main>
+  <footer class="footer-bar">
+    <div><strong>KwhLabel Local v1.0.0</strong> · 100% Client-Side Static Prepress (Zero Upload, Zero Cookies, Strict CSP) · Native DeviceCMYK (0/0/100/0 Process Yellow + 0/0/0/100 Black) PDF &amp; 300 DPI Web PNG</div>
+    <div class="footer-disclaimer">Regulatory Boundary: Generates 16 CFR Part 305 (§305.20 Appliance, §305.21 Ceiling Fan, §305.23 Lighting Facts, §305.27 Web Disclosures) prepress layouts only. Manufacturers and importers remain responsible for accredited DOE laboratory testing and CCMS certification filings.</div>
+  </footer>
+  <script type="module" src="../js/app-batch.mjs"></script>
+</body>
+</html>

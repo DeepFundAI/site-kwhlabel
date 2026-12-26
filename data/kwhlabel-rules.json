@@ -1,0 +1,57 @@
+{
+  "regulation": "US FTC Energy Labeling Rule — 16 CFR Part 305 (Appendix L)",
+  "defaults": {
+    "applianceRatePerKwh": 0.16,
+    "ceilingFanRatePerKwh": 0.12,
+    "ceilingFanHoursPerDay": 6.4,
+    "lightingRatePerKwh": 0.11,
+    "lightingHoursPerDay": 3.0
+  },
+  "ratePresets": [
+    { "label": "16¢/kWh (DOE/FTC 2024+)", "value": 0.16 },
+    { "label": "14¢/kWh (FTC 2022)", "value": 0.14 },
+    { "label": "12¢/kWh (Ceiling Fan Statutory)", "value": 0.12 },
+    { "label": "11¢/kWh (Lighting Statutory)", "value": 0.11 }
+  ],
+  "applianceCategories": [
+    { "id": "refrigerator", "label": "Refrigerator-Freezer / Compact Mini-Fridge", "capacityLabel": "Capacity" },
+    { "id": "portable_ac", "label": "Portable Air Conditioner", "capacityLabel": "Cooling Capacity (SACC)" },
+    { "id": "room_ac", "label": "Room Air Conditioner", "capacityLabel": "Cooling Capacity" },
+    { "id": "dehumidifier", "label": "Dehumidifier", "capacityLabel": "Water Removal Capacity" },
+    { "id": "television", "label": "Television", "capacityLabel": "Screen Size" },
+    { "id": "water_heater", "label": "Electric Water Heater", "capacityLabel": "First Hour Rating" },
+    { "id": "dishwasher", "label": "Dishwasher", "capacityLabel": "Standard Capacity" },
+    { "id": "clothes_washer", "label": "Clothes Washer", "capacityLabel": "Tub Volume" }
+  ],
+  "fieldLimits": {
+    "brand": 48,
+    "modelNumber": 40,
+    "categoryNote": 72,
+    "capacitySpec": 48,
+    "sku": 28,
+    "fuelNote": 64
+  },
+  "kelvinBounds": {
+    "minHard": 1800,
+    "maxHard": 7000,
+    "scaleMin": 2000,
+    "scaleMax": 6500
+  },
+  "prohibitedClaims": [
+    "ftc approved",
+    "approved by ftc",
+    "approved by the ftc",
+    "doe certified",
+    "certified by doe",
+    "certified by the doe",
+    "doe approved",
+    "government endorsed",
+    "u.s. government approved",
+    "us government approved",
+    "federal government approved",
+    "epa approved"
+  ],
+  "disclaimers": {
+    "nonTesting": "Prepress Artwork & Math Tool Only — KwhLabel Local formats 16 CFR Part 305 labels offline and does NOT perform DOE laboratory testing or submit CCMS compliance filings."
+  }
+}

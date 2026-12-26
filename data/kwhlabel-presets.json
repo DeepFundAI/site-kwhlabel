@@ -1,0 +1,121 @@
+[
+  {
+    "id": "compact-mini-fridge",
+    "label": "1. Mini-Fridge (5.25\"x7.375\")",
+    "state": {
+      "labelType": "appliance",
+      "templateId": "5.25x7.375",
+      "applianceCategory": "refrigerator",
+      "brand": "FrostLine Appliances",
+      "modelNumber": "FL-CF44-SS",
+      "categoryNote": "Compact Refrigerator-Freezer - Manual Defrost",
+      "capacitySpec": "4.4 cubic feet",
+      "annualKwh": "245",
+      "ratePerKwh": "0.16",
+      "rangeLow": "31",
+      "rangeHigh": "58",
+      "showEnergyStar": false,
+      "energyStarAttested": false
+    }
+  },
+  {
+    "id": "portable-ac-10k",
+    "label": "2. Portable AC 10k BTU",
+    "state": {
+      "labelType": "appliance",
+      "templateId": "5.25x7.375",
+      "applianceCategory": "portable_ac",
+      "brand": "BreezeCore Climate",
+      "modelNumber": "BC-PAC10S-26",
+      "categoryNote": "Portable Air Conditioner (Dual-Hose SACC)",
+      "capacitySpec": "10,000 BTU/hr SACC",
+      "annualKwh": "560",
+      "ratePerKwh": "0.16",
+      "rangeLow": "64",
+      "rangeHigh": "128",
+      "showEnergyStar": false,
+      "energyStarAttested": false
+    }
+  },
+  {
+    "id": "dehumidifier-50pt",
+    "label": "3. 50-Pint Dehumidifier",
+    "state": {
+      "labelType": "appliance",
+      "templateId": "5.25x7.375",
+      "applianceCategory": "dehumidifier",
+      "brand": "DryVault Home",
+      "modelNumber": "DV-50PT-PRO",
+      "categoryNote": "Portable Dehumidifier (50 Pints/Day)",
+      "capacitySpec": "50.0 pints/day",
+      "annualKwh": "310",
+      "ratePerKwh": "0.16",
+      "rangeLow": "38",
+      "rangeHigh": "74",
+      "showEnergyStar": true,
+      "energyStarAttested": true
+    }
+  },
+  {
+    "id": "ceiling-fan-52",
+    "label": "4. 52\" Ceiling Fan (§305.21)",
+    "state": {
+      "labelType": "ceiling_fan",
+      "templateId": "4.0x3.0",
+      "applianceCategory": "refrigerator",
+      "brand": "AeroSpan Fans",
+      "modelNumber": "AS-52DC-WHT",
+      "categoryNote": "52-Inch Indoor Standard Ceiling Fan",
+      "capacitySpec": "52 in. blade span",
+      "fanCfm": "4850",
+      "fanWatts": "38",
+      "fanHoursPerDay": "6.4",
+      "ratePerKwh": "0.12",
+      "rangeLow": "6",
+      "rangeHigh": "24",
+      "showEnergyStar": false,
+      "energyStarAttested": false
+    }
+  },
+  {
+    "id": "led-tv-55-compact",
+    "label": "5. 55\" 4K LED TV (5.25\"x5.5\")",
+    "state": {
+      "labelType": "appliance",
+      "templateId": "5.25x5.5",
+      "applianceCategory": "television",
+      "brand": "LumaView Electronics",
+      "modelNumber": "LV-55UHD-Q8",
+      "categoryNote": "Television (55-Inch Class 4K LED)",
+      "capacitySpec": "54.6 in. diagonal",
+      "annualKwh": "125",
+      "ratePerKwh": "0.16",
+      "rangeLow": "12",
+      "rangeHigh": "34",
+      "showEnergyStar": false,
+      "energyStarAttested": false
+    }
+  },
+  {
+    "id": "a19-9w-led-bulb",
+    "label": "6. A19 9W LED (§305.23)",
+    "state": {
+      "labelType": "lighting_facts",
+      "templateId": "2.5x3.5",
+      "brand": "BrightPath Lighting",
+      "modelNumber": "BP-A19-9W-27K",
+      "categoryNote": "A19 General Service LED Lamp",
+      "capacitySpec": "Medium E26 Base",
+      "rawLumens": "800",
+      "lampWatts": "9",
+      "ratedHours": "15000",
+      "kelvin": "2700",
+      "lightingHoursPerDay": "3.0",
+      "ratePerKwh": "0.11",
+      "containsMercury": false,
+      "includeFrontPdp": true,
+      "showEnergyStar": false,
+      "energyStarAttested": false
+    }
+  }
+]

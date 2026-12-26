@@ -1,0 +1,62 @@
+[
+  {
+    "id": "5.25x7.375",
+    "name": "Standard EnergyGuide (5.25\" x 7.375\")",
+    "shortName": "5.25\" x 7.375\"",
+    "widthIn": 5.25,
+    "heightIn": 7.375,
+    "widthPt": 378,
+    "heightPt": 531,
+    "allowedTypes": ["appliance"],
+    "isMultiUp": false,
+    "cfr": "16 CFR § 305.20"
+  },
+  {
+    "id": "5.25x5.5",
+    "name": "Compact EnergyGuide / Box Panel (5.25\" x 5.5\")",
+    "shortName": "5.25\" x 5.5\"",
+    "widthIn": 5.25,
+    "heightIn": 5.5,
+    "widthPt": 378,
+    "heightPt": 396,
+    "allowedTypes": ["appliance", "ceiling_fan"],
+    "isMultiUp": false,
+    "cfr": "16 CFR § 305.20 / § 305.21"
+  },
+  {
+    "id": "4.0x3.0",
+    "name": "Ceiling Fan Packaging PDP (4.0\" x 3.0\")",
+    "shortName": "4.0\" x 3.0\"",
+    "widthIn": 4.0,
+    "heightIn": 3.0,
+    "widthPt": 288,
+    "heightPt": 216,
+    "allowedTypes": ["ceiling_fan"],
+    "isMultiUp": false,
+    "cfr": "16 CFR § 305.21"
+  },
+  {
+    "id": "2.5x3.5",
+    "name": "Lighting Facts Box + Front PDP (2.5\" x 3.5\")",
+    "shortName": "2.5\" x 3.5\"",
+    "widthIn": 2.5,
+    "heightIn": 3.5,
+    "widthPt": 180,
+    "heightPt": 252,
+    "allowedTypes": ["lighting_facts"],
+    "isMultiUp": false,
+    "cfr": "16 CFR § 305.23"
+  },
+  {
+    "id": "us-letter-multiup",
+    "name": "US Letter Proof Sheet (8.5\" x 11\" + Dual Rulers)",
+    "shortName": "US Letter Proof",
+    "widthIn": 8.5,
+    "heightIn": 11.0,
+    "widthPt": 612,
+    "heightPt": 792,
+    "allowedTypes": ["appliance", "ceiling_fan", "lighting_facts"],
+    "isMultiUp": true,
+    "cfr": "16 CFR Part 305 Proof Sheet"
+  }
+]

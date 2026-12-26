@@ -1,0 +1,9 @@
+{
+  "columns": [
+    "sku", "labelType", "templateId", "brand", "modelNumber", "categoryNote", "capacitySpec",
+    "annualKwh", "ratePerKwh", "rangeLow", "rangeHigh",
+    "fanCfm", "fanWatts", "fanHoursPerDay",
+    "rawLumens", "lampWatts", "ratedHours", "kelvin", "lightingHoursPerDay", "containsMercury"
+  ],
+  "sampleCsv": "sku,labelType,templateId,brand,modelNumber,categoryNote,capacitySpec,annualKwh,ratePerKwh,rangeLow,rangeHigh,fanCfm,fanWatts,fanHoursPerDay,rawLumens,lampWatts,ratedHours,kelvin,lightingHoursPerDay,containsMercury\nEG-FRIDGE-01,appliance,5.25x7.375,FrostLine Appliances,FL-CF44-SS,Compact Refrigerator-Freezer,4.4 cu. ft.,245,0.16,31,58,,,,,,,,,\nEG-PAC-10K,appliance,5.25x7.375,BreezeCore Climate,BC-PAC10S-26,Portable Air Conditioner,10000 BTU SACC,560,0.16,64,128,,,,,,,,,\nEG-TV55-CMP,appliance,5.25x5.5,LumaView Electronics,LV-55UHD-Q8,55-Inch Class 4K LED TV,54.6 in. diag.,125,0.16,12,34,,,,,,,,,\nFAN-52DC-04,ceiling_fan,4.0x3.0,AeroSpan Fans,AS-52DC-WHT,52-Inch Indoor Ceiling Fan,52 in. span,,0.12,6,24,4850,38,6.4,,,,,,\nLED-A19-9W,lighting_facts,2.5x3.5,BrightPath Lighting,BP-A19-9W-27K,A19 General Service LED,E26 Base,,0.11,,,,,,800,9,15000,2700,3.0,false\nCFL-13W-HG,lighting_facts,2.5x3.5,BrightPath Lighting,BP-CFL-13W-41K,Spiral CFL Lamp (Mercury),E26 Base,,0.11,,,,,,898,13,10000,4100,3.0,true"
+}

@@ -1,0 +1,14 @@
+{
+  "appName": "KwhLabel Local",
+  "version": "1.0.0",
+  "salesEnabled": false,
+  "checkoutEnabled": false,
+  "freeCsvRowLimit": 100,
+  "standards": [
+    "US FTC 16 CFR § 305.20 Appliance EnergyGuide (5.25\"x7.375\" & 5.25\"x5.5\")",
+    "US FTC 16 CFR § 305.21 Ceiling Fan EnergyGuide (4.0\"x3.0\" & 5.25\"x5.5\", 6.4 hrs/day @ 12c/kWh)",
+    "US FTC 16 CFR § 305.23 Lighting Facts (2.5\"x3.5\" + Front PDP, 3 hrs/day @ 11c/kWh, 5-lm rounding, Hg vector)",
+    "US FTC 16 CFR § 305.27 Internet/E-Commerce Web PNG (300 DPI) & Clickable Badge SVG"
+  ],
+  "nonTestingNotice": "Free Offline Prepress Preview (salesEnabled: false) · Generates US FTC 16 CFR Part 305 EnergyGuide & Lighting Facts artwork locally in your browser — does NOT perform DOE laboratory testing or submit CCMS filings."
+}
